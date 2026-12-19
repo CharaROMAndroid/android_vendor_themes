@@ -1113,7 +1113,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/AuroraWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/AuroraWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1141,7 +1141,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/BarsWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/BarsWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1169,7 +1169,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/DoraWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/DoraWiFiOverlay.apk",
           "fileSize": 25418,
           "enabled": true
         }
@@ -1197,7 +1197,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/FaintUIWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/FaintUIWiFiOverlay.apk",
           "fileSize": 17332,
           "enabled": true
         }
@@ -1225,7 +1225,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/ForlornWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/ForlornWiFiOverlay.apk",
           "fileSize": 17332,
           "enabled": true
         }
@@ -1253,7 +1253,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/GradiconWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/GradiconWiFiOverlay.apk",
           "fileSize": 45664,
           "enabled": true
         }
@@ -1281,7 +1281,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/InsideWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/InsideWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1309,7 +1309,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/NothingDotWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/NothingDotWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1337,7 +1337,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/PlumpyWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/PlumpyWiFiOverlay.apk",
           "fileSize": 17332,
           "enabled": true
         }
@@ -1365,7 +1365,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/RoundWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/RoundWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1393,7 +1393,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/SneakyWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/SneakyWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1421,7 +1421,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/StrokeWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/StrokeWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1449,7 +1449,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/WavyWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/WavyWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
@@ -1477,7 +1477,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/WeedWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/WeedWiFiOverlay.apk",
           "fileSize": 25321,
           "enabled": true
         }
@@ -1505,7 +1505,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/XperiaWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/XperiaWiFiOverlay.apk",
           "fileSize": 17129,
           "enabled": true
         }
@@ -1533,7 +1533,7 @@
           "targets": [
             "wifi"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/ZigZagWiFiOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/wifiicons/ZigZagWiFiOverlay.apk",
           "fileSize": 13033,
           "enabled": true
         }
