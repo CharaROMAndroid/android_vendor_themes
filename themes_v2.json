@@ -105,7 +105,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/AquariumSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/AquariumSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -133,7 +133,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/AuroraSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/AuroraSignalOverlay.apk",
           "fileSize": 35308,
           "enabled": true
         }
@@ -161,7 +161,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/BarsSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/BarsSignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -189,7 +189,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/ButterflySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/ButterflySignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -217,7 +217,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/CircleSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/CircleSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -245,7 +245,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/DaunSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/DaunSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -273,7 +273,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/DecSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/DecSignalOverlay.apk",
           "fileSize": 46385,
           "enabled": true
         }
@@ -301,7 +301,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/DeepSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/DeepSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -329,7 +329,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/DoraSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/DoraSignalOverlay.apk",
           "fileSize": 42289,
           "enabled": true
         }
@@ -357,7 +357,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/EqualSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/EqualSignalOverlay.apk",
           "fileSize": 34097,
           "enabled": true
         }
@@ -385,7 +385,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/FaintUISignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/FaintUISignalOverlay.apk",
           "fileSize": 39404,
           "enabled": true
         }
@@ -413,7 +413,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/FanSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/FanSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -441,7 +441,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/ForlornSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/ForlornSignalOverlay.apk",
           "fileSize": 31212,
           "enabled": true
         }
@@ -469,7 +469,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/GradiconSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/GradiconSignalOverlay.apk",
           "fileSize": 115666,
           "enabled": true
         }
@@ -497,7 +497,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/HuaweiSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/HuaweiSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -525,7 +525,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/InsideSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/InsideSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -553,7 +553,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IosSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/IosSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -581,7 +581,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/MiniSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/MiniSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -609,7 +609,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/NothingDotSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/NothingDotSignalOverlay.apk",
           "fileSize": 103810,
           "enabled": true
         }
@@ -637,7 +637,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/OdinSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/OdinSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -665,7 +665,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/PillsSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/PillsSignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -693,7 +693,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/PlumpySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/PlumpySignalOverlay.apk",
           "fileSize": 35308,
           "enabled": true
         }
@@ -721,7 +721,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/RelSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/RelSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -749,7 +749,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/RomanSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/RomanSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -777,7 +777,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/RoundSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/RoundSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -805,7 +805,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/ScrollSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/ScrollSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -833,7 +833,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/SeaSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/SeaSignalOverlay.apk",
           "fileSize": 30001,
           "enabled": true
         }
@@ -861,7 +861,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/SneakySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/SneakySignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -889,7 +889,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/StackSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/StackSignalOverlay.apk",
           "fileSize": 50481,
           "enabled": true
         }
@@ -917,7 +917,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/StrokeSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/StrokeSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -945,7 +945,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/WannuiSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/WannuiSignalOverlay.apk",
           "fileSize": 25905,
           "enabled": true
         }
@@ -973,7 +973,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/WavySignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/WavySignalOverlay.apk",
           "fileSize": 21809,
           "enabled": true
         }
@@ -1001,7 +1001,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/WindowsSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/WindowsSignalOverlay.apk",
           "fileSize": 34097,
           "enabled": true
         }
@@ -1029,7 +1029,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/WingSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/WingSignalOverlay.apk",
           "fileSize": 144689,
           "enabled": true
         }
@@ -1057,7 +1057,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/XperiaSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/XperiaSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
@@ -1085,7 +1085,7 @@
           "targets": [
             "signal"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/ZigZagSignalOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/signalicons/ZigZagSignalOverlay.apk",
           "fileSize": 17713,
           "enabled": true
         }
