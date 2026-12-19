@@ -1561,7 +1561,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackAcherusAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackAcherusAndroidOverlay.apk",
           "fileSize": 44567,
           "enabled": true
         },
@@ -1571,7 +1571,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackAcherusSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackAcherusSystemUIOverlay.apk",
           "fileSize": 138190,
           "enabled": true
         }
@@ -1599,7 +1599,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackAuroraAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackAuroraAndroidOverlay.apk",
           "fileSize": 135346,
           "enabled": true
         },
@@ -1609,7 +1609,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackAuroraSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackAuroraSystemUIOverlay.apk",
           "fileSize": 388877,
           "enabled": true
         }
@@ -1637,7 +1637,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackCircularAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackCircularAndroidOverlay.apk",
           "fileSize": 84530,
           "enabled": true
         },
@@ -1647,7 +1647,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackCircularSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackCircularSystemUIOverlay.apk",
           "fileSize": 70484,
           "enabled": true
         }
@@ -1675,7 +1675,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackFaintUIAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackFaintUIAndroidOverlay.apk",
           "fileSize": 71767,
           "enabled": true
         },
@@ -1685,7 +1685,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackFaintUISystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackFaintUISystemUIOverlay.apk",
           "fileSize": 62292,
           "enabled": true
         }
@@ -1713,7 +1713,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackFilledAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackFilledAndroidOverlay.apk",
           "fileSize": 71767,
           "enabled": true
         },
@@ -1723,7 +1723,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackFilledSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackFilledSystemUIOverlay.apk",
           "fileSize": 62292,
           "enabled": true
         }
@@ -1751,7 +1751,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackGradiconAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackGradiconAndroidOverlay.apk",
           "fileSize": 406338,
           "enabled": true
         },
@@ -1761,7 +1761,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackGradiconSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackGradiconSystemUIOverlay.apk",
           "fileSize": 1125207,
           "enabled": true
         }
@@ -1789,7 +1789,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackKaiAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackKaiAndroidOverlay.apk",
           "fileSize": 104973,
           "enabled": true
         },
@@ -1799,7 +1799,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackKaiSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackKaiSystemUIOverlay.apk",
           "fileSize": 128030,
           "enabled": true
         }
@@ -1827,7 +1827,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackLornAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackLornAndroidOverlay.apk",
           "fileSize": 131324,
           "enabled": true
         },
@@ -1837,7 +1837,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackLornSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackLornSystemUIOverlay.apk",
           "fileSize": 367388,
           "enabled": true
         }
@@ -1865,7 +1865,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackNostalgicAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackNostalgicAndroidOverlay.apk",
           "fileSize": 53926,
           "enabled": true
         },
@@ -1875,7 +1875,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackNostalgicSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackNostalgicSystemUIOverlay.apk",
           "fileSize": 67113,
           "enabled": true
         }
@@ -1903,7 +1903,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackOOSAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackOOSAndroidOverlay.apk",
           "fileSize": 80483,
           "enabled": true
         },
@@ -1913,7 +1913,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackOOSSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackOOSSystemUIOverlay.apk",
           "fileSize": 66214,
           "enabled": true
         }
@@ -1941,7 +1941,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackOutlineAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackOutlineAndroidOverlay.apk",
           "fileSize": 149210,
           "enabled": true
         },
@@ -1951,7 +1951,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackOutlineSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackOutlineSystemUIOverlay.apk",
           "fileSize": 278421,
           "enabled": true
         }
@@ -1979,7 +1979,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackPlumpyAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackPlumpyAndroidOverlay.apk",
           "fileSize": 138914,
           "enabled": true
         },
@@ -1989,7 +1989,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackPlumpySystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackPlumpySystemUIOverlay.apk",
           "fileSize": 425659,
           "enabled": true
         }
@@ -2017,7 +2017,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackPUIAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackPUIAndroidOverlay.apk",
           "fileSize": 152490,
           "enabled": true
         },
@@ -2027,7 +2027,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackPUISystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackPUISystemUIOverlay.apk",
           "fileSize": 170152,
           "enabled": true
         }
@@ -2055,7 +2055,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackRoundedAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackRoundedAndroidOverlay.apk",
           "fileSize": 75863,
           "enabled": true
         },
@@ -2065,7 +2065,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackRoundedSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackRoundedSystemUIOverlay.apk",
           "fileSize": 66388,
           "enabled": true
         }
@@ -2093,7 +2093,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackSamAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackSamAndroidOverlay.apk",
           "fileSize": 96247,
           "enabled": true
         },
@@ -2103,7 +2103,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackSamSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackSamSystemUIOverlay.apk",
           "fileSize": 113942,
           "enabled": true
         }
@@ -2131,7 +2131,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackVictorAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackVictorAndroidOverlay.apk",
           "fileSize": 96449,
           "enabled": true
         },
@@ -2141,7 +2141,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackVictorSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackVictorSystemUIOverlay.apk",
           "fileSize": 124242,
           "enabled": true
         }
@@ -2169,7 +2169,7 @@
           "targets": [
             "android"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackXperiaAndroidOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackXperiaAndroidOverlay.apk",
           "fileSize": 76316,
           "enabled": true
         },
@@ -2179,7 +2179,7 @@
           "targets": [
             "systemui"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/IconPackXperiaSystemUIOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/iconpacks/IconPackXperiaSystemUIOverlay.apk",
           "fileSize": 57943,
           "enabled": true
         }
