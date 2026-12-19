@@ -2209,7 +2209,7 @@
           "targets": [
             "android.theme.customization.back_gesture"
           ],
-          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/apks/BackGestureDotTrailOverlay.apk",
+          "downloadUrl": "https://raw.githubusercontent.com/crdroidandroid/android_vendor_themes/17.0/backgestures/BackGestureDotTrailOverlay.apk",
           "fileSize": 12638,
           "enabled": true
         }
