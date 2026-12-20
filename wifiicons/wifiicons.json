@@ -7,8 +7,8 @@
       "package": "com.custom.overlay.systemui.wifiAurora",
       "versionCode": 1,
       "file": "AuroraWiFiOverlay.apk",
-      "size": 13033,
-      "sha256": "0ab56f41dca6f194715e93e533abb1b2e49d82e4207f11be6136d097b81a7fa6"
+      "size": 13041,
+      "sha256": "a35f35f4cf816645c612e1e84c355e2d78379439f24043ef357510e07db8a54e"
     },
     {
       "id": "bars",
@@ -16,8 +16,8 @@
       "package": "com.android.systemui.wifibar_h",
       "versionCode": 1,
       "file": "BarsWiFiOverlay.apk",
-      "size": 13033,
-      "sha256": "26992e523803ad0374cfedba159d5d13a08897b604a70573b2d9bbdee57e85f5"
+      "size": 13041,
+      "sha256": "85cbd9a07c99b87a080225be598ee3b4325c93d10ec788aba09ea873f5120c9c"
     },
     {
       "id": "dora",
@@ -25,8 +25,8 @@
       "package": "com.android.systemui.wifibar_j",
       "versionCode": 1,
       "file": "DoraWiFiOverlay.apk",
-      "size": 25418,
-      "sha256": "56e64dba74bca56d6f77b5ee2221270a6da374a1b1a949fa53e793092b8825df"
+      "size": 25426,
+      "sha256": "48cd6fc9767caa5077e7dbab4c249fecda4d5111cdf1c339d1af2782bc4824e3"
     },
     {
       "id": "faintui",
@@ -34,8 +34,8 @@
       "package": "com.custom.overlay.systemui.wifiFaintUI",
       "versionCode": 1,
       "file": "FaintUIWiFiOverlay.apk",
-      "size": 17332,
-      "sha256": "b5abbff20ec1a5df1654763a50442789a199752a88e363256a21cccfae7cdee1"
+      "size": 17340,
+      "sha256": "911d11baeca8bdbff6463cbececbed2feda07c0bf086aaa7958a3d3a198586cc"
     },
     {
       "id": "forlorn",
@@ -43,8 +43,8 @@
       "package": "com.custom.overlay.systemui.wifiForlorn",
       "versionCode": 1,
       "file": "ForlornWiFiOverlay.apk",
-      "size": 17332,
-      "sha256": "272c0ac9a98799e7c2333d67b449e094cd67ec4a9e46abf8e5acc0f8a127eb21"
+      "size": 17340,
+      "sha256": "3070e143dd0490a070ca822983cfcce400861a5a4c8f2f4e21e1f6d54004442e"
     },
     {
       "id": "gradicon",
@@ -52,8 +52,8 @@
       "package": "com.android.systemui.wifiGradicon",
       "versionCode": 1,
       "file": "GradiconWiFiOverlay.apk",
-      "size": 45664,
-      "sha256": "cd81f050ec590cb2bdac5b6229bd7d8a91d9a5e455d565ba93c4f070c64a48a6"
+      "size": 45672,
+      "sha256": "445cc547b715ba99c3237aef97eeac042f2e0206ced611be7b7db40615eede0b"
     },
     {
       "id": "inside",
@@ -61,8 +61,8 @@
       "package": "com.android.systemui.wifibar_g",
       "versionCode": 1,
       "file": "InsideWiFiOverlay.apk",
-      "size": 13033,
-      "sha256": "e068b9ed9235f195e1c407bef71d7b314b2e994387c1fb2363e8c6d9ec9babc7"
+      "size": 13041,
+      "sha256": "a8f920d40ea27a5cdf0ddc09ea40056585fe1987df66887632e8034f11686ca5"
     },
     {
       "id": "nothingdot",
@@ -70,8 +70,8 @@
       "package": "com.android.systemui.wifiNothingDot",
       "versionCode": 1,
       "file": "NothingDotWiFiOverlay.apk",
-      "size": 13033,
-      "sha256": "0b23a7c7c02053e04e5b4f5188b79cecf6803658300a2ca97dae6f478ee7e36b"
+      "size": 13041,
+      "sha256": "cc4d1fd23feb3a2ae949bbc981f71225671a567101240c4c6f7e2ca3db5be002"
     },
     {
       "id": "plumpy",
@@ -79,8 +79,8 @@
       "package": "com.custom.overlay.systemui.wifiPlumpy",
       "versionCode": 1,
       "file": "PlumpyWiFiOverlay.apk",
-      "size": 17332,
-      "sha256": "b527ac0864e49bc988bd73fb25fc6118380d7df52f0d9f2b4a9c14bd90af078b"
+      "size": 17340,
+      "sha256": "e5ec9ffce6c5c87b6f50fac7c8a4d9ab4e7d58ced7f27e0503a12f64c6faab5c"
     },
     {
       "id": "round",
@@ -88,8 +88,8 @@
       "package": "com.android.systemui.wifibar_f",
       "versionCode": 1,
       "file": "RoundWiFiOverlay.apk",
-      "size": 13033,
-      "sha256": "72732c32f58d636abc37ac314586278d7edd54633c68f1b7f5e833dac391f980"
+      "size": 13041,
+      "sha256": "6072bb24010e55797a23cc302f719e3d1a17793b2ba0aaafab94206e70f248a6"
     },
     {
       "id": "sneaky",
@@ -97,8 +97,8 @@
       "package": "com.android.systemui.wifibar_b",
       "versionCode": 1,
       "file": "SneakyWiFiOverlay.apk",
-      "size": 13033,
-      "sha256": "8042cfe1b456eb331a9c77ef49cc0447c2b029ae9e5b808e5d2be350e5b80714"
+      "size": 13041,
+      "sha256": "e09ef3de527865fbe1db9f478b54cb3922e5db9e8a866227762ab4f4c5440080"
     },
     {
       "id": "stroke",
@@ -106,8 +106,8 @@
       "package": "com.android.systemui.wifibar_a",
       "versionCode": 1,
       "file": "StrokeWiFiOverlay.apk",
-      "size": 13033,
-      "sha256": "867040a253bee01ec66f8e67dffb02215b539a35707801431787dae8f2742891"
+      "size": 13041,
+      "sha256": "58e30fd063babce5f91f9e48841811fbb7cec114ef13c3afbdee06b730503ac9"
     },
     {
       "id": "wavy",
@@ -115,8 +115,8 @@
       "package": "com.android.systemui.wifibar_e",
       "versionCode": 1,
       "file": "WavyWiFiOverlay.apk",
-      "size": 13033,
-      "sha256": "0eda43dd61195c5c98050eb917e77169a19fa681a9ed1acd6208e5fefda355b1"
+      "size": 13041,
+      "sha256": "e5ef2db5a1d39a4a99cec4b6d97f9d4551ddd50d1777062c2024ca1cc937df60"
     },
     {
       "id": "weed",
@@ -124,8 +124,8 @@
       "package": "com.android.systemui.wifibar_i",
       "versionCode": 1,
       "file": "WeedWiFiOverlay.apk",
-      "size": 25321,
-      "sha256": "f6c8bbce2aeba7bdd3afa0d14e711d46efc2c661c8500e94d3be9d61f6c6f675"
+      "size": 25329,
+      "sha256": "1b4aa5646467b827e313f89ef9a5326d85f570408112f9235da570953caf2620"
     },
     {
       "id": "xperia",
@@ -133,8 +133,8 @@
       "package": "com.android.systemui.wifibar_c",
       "versionCode": 1,
       "file": "XperiaWiFiOverlay.apk",
-      "size": 17129,
-      "sha256": "a438094c4ce8fd828be2848612f9fd402ae913c152cec2b66305217d69b63b20"
+      "size": 17137,
+      "sha256": "318282513cdfda53299edd0daaad3ea7c99068cec6406da9a4d3db6ff0db3b00"
     },
     {
       "id": "zigzag",
@@ -142,8 +142,8 @@
       "package": "com.android.systemui.wifibar_d",
       "versionCode": 1,
       "file": "ZigZagWiFiOverlay.apk",
-      "size": 13033,
-      "sha256": "a89deaa401a2051c70bdefaa1984c7b6e937efdd6c13c2577c40fe5a3b535461"
+      "size": 13041,
+      "sha256": "47609de403fb23128d93ec0efdc49c5bb6ad39ef6c1b792f0d6a3ba21258cea9"
     }
   ]
 }

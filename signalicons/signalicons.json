@@ -7,8 +7,8 @@
       "package": "com.android.systemui.signalbar_aa",
       "versionCode": 1,
       "file": "AquariumSignalOverlay.apk",
-      "size": 30001,
-      "sha256": "394bfe125ce7e40ca6f1ff0c948e0303bf494ef016c64a91205c9d5e6ae35c83"
+      "size": 30009,
+      "sha256": "26c3151a7217a7d67049bff14c6028bb3eb153f7bb9293f0831e244f08bb9c9b"
     },
     {
       "id": "aurora",
@@ -16,8 +16,8 @@
       "package": "com.custom.overlay.systemui.signalAurora",
       "versionCode": 1,
       "file": "AuroraSignalOverlay.apk",
-      "size": 35308,
-      "sha256": "20a394740f5c38647c3129c28297149db0d17dfefe14180b3f5c896871f0f5f6"
+      "size": 35316,
+      "sha256": "ae7a00adcbbb841e3956ea49d5b0fe8b4203162e41448a0814977d62c9aa6039"
     },
     {
       "id": "bars",
@@ -25,8 +25,8 @@
       "package": "com.android.systemui.signalbar_h",
       "versionCode": 1,
       "file": "BarsSignalOverlay.apk",
-      "size": 21809,
-      "sha256": "1037ff70cf1583edd8b9186ca304efcfc3b941fe99ba5ea130db2cd6c5cb68b9"
+      "size": 21817,
+      "sha256": "baeb822a619c3f5c818956447e5b2aed5bd43cf7452d63e78d2e227805851cf1"
     },
     {
       "id": "butterfly",
@@ -34,8 +34,8 @@
       "package": "com.android.systemui.signalbar_ab",
       "versionCode": 1,
       "file": "ButterflySignalOverlay.apk",
-      "size": 21809,
-      "sha256": "1b245c814305e695e6bed640241f6cf74416d9907460755eee7a25b24188b512"
+      "size": 21817,
+      "sha256": "1c1c99c7c73e11da683423b3fad50d5337dc7b079ad982013fa39deb3a97a7b4"
     },
     {
       "id": "circle",
@@ -43,8 +43,8 @@
       "package": "com.android.systemui.signalbar_aq",
       "versionCode": 1,
       "file": "CircleSignalOverlay.apk",
-      "size": 17713,
-      "sha256": "28bac144c966996f909a18391fc0f23ed3911b6226597fe9a0b03f029e20804e"
+      "size": 17721,
+      "sha256": "1a68bd06b12a72d931463dd54147565d7cfbfcfa3e6b6a3089a88b073a7c0c80"
     },
     {
       "id": "daun",
@@ -52,8 +52,8 @@
       "package": "com.android.systemui.signalbar_ac",
       "versionCode": 1,
       "file": "DaunSignalOverlay.apk",
-      "size": 30001,
-      "sha256": "0f718e0a8cd453a9c2c67b5313a3be85c86b09c9cc1baedb0f5fb2e588d372eb"
+      "size": 30009,
+      "sha256": "dbeeae622bdaba1da61462918e699b18613b07a82f5ad7ef243550912e95ae3e"
     },
     {
       "id": "dec",
@@ -61,8 +61,8 @@
       "package": "com.android.systemui.signalbar_ad",
       "versionCode": 1,
       "file": "DecSignalOverlay.apk",
-      "size": 46385,
-      "sha256": "7c77aaab444861a0cf01ee9e077c8b983d6518761c5229b17baeb243a401aad3"
+      "size": 46393,
+      "sha256": "57f85298e9f763431d00bdc715960393e57e7f055b277a2cdfbef52df99c7792"
     },
     {
       "id": "deep",
@@ -70,8 +70,8 @@
       "package": "com.android.systemui.signalbar_ae",
       "versionCode": 1,
       "file": "DeepSignalOverlay.apk",
-      "size": 30001,
-      "sha256": "3ae128c7b003316b1551aa3c3bf84201bd8127865003de0f146057b39a7870a7"
+      "size": 30009,
+      "sha256": "0f7730eccdebdbb93fcc37aa1da0f34ecc1ad0e1b051be6ea1a9942bca265c44"
     },
     {
       "id": "dora",
@@ -79,8 +79,8 @@
       "package": "com.android.systemui.signalbar_j",
       "versionCode": 1,
       "file": "DoraSignalOverlay.apk",
-      "size": 42289,
-      "sha256": "9cc015606d231732158c932b422955834c0024a7f907d2c421c1787e00c454b6"
+      "size": 42297,
+      "sha256": "28fcd3099716f445458608e60f7ef693df2b868864e827b6e3ada18bffed0a82"
     },
     {
       "id": "equal",
@@ -88,8 +88,8 @@
       "package": "com.android.systemui.signalbar_af",
       "versionCode": 1,
       "file": "EqualSignalOverlay.apk",
-      "size": 34097,
-      "sha256": "97817e5b1e570a8dcb073f4a378f83eefa517e1d807c20b54c24aa4045e4fec6"
+      "size": 34105,
+      "sha256": "e987a85d5f6ba8d6ee337bf94229d485d3bd6156ab430de9bd9096279ca58f6b"
     },
     {
       "id": "faintui",
@@ -97,8 +97,8 @@
       "package": "com.custom.overlay.systemui.signalFaintUI",
       "versionCode": 1,
       "file": "FaintUISignalOverlay.apk",
-      "size": 39404,
-      "sha256": "d0ec2977b1b4837504d5fd7e37680232cf1b03beba5679a83103f7e6b610aa8d"
+      "size": 39412,
+      "sha256": "453c957c7006818dcee25e9c33dad0d162479f451a329160b79773b898cb64dc"
     },
     {
       "id": "fan",
@@ -106,8 +106,8 @@
       "package": "com.android.systemui.signalbar_ag",
       "versionCode": 1,
       "file": "FanSignalOverlay.apk",
-      "size": 25905,
-      "sha256": "9b6b6c5ea58309b0c70873fc096e4e50259930eb7e07a53d3899912c1e450915"
+      "size": 25913,
+      "sha256": "31d70df18a5e951474014a772d028ba20df7512a4b7d27e460250c81a06a2de7"
     },
     {
       "id": "forlorn",
@@ -115,8 +115,8 @@
       "package": "com.custom.overlay.systemui.signalForlorn",
       "versionCode": 1,
       "file": "ForlornSignalOverlay.apk",
-      "size": 31212,
-      "sha256": "9d57bbfef4ad8621f2e978d4f8fb32ebae2720c02a68f6e5935c023d6b44e450"
+      "size": 31220,
+      "sha256": "45f3432478d8ce0bbfbf1ecc7fc82a8b32846fe8d997b75623091388c00c5aaf"
     },
     {
       "id": "gradicon",
@@ -124,8 +124,8 @@
       "package": "com.android.systemui.signalGradicon",
       "versionCode": 1,
       "file": "GradiconSignalOverlay.apk",
-      "size": 115666,
-      "sha256": "041619e976766708852dfbfebf46a48c1108aa295b3581443176f186045ca89e"
+      "size": 115674,
+      "sha256": "b0da2f6927b1822c8d0a28b5e2ae09deb09702c99fe203882ec118beab4e8765"
     },
     {
       "id": "huawei",
@@ -133,8 +133,8 @@
       "package": "com.android.systemui.signalbar_ah",
       "versionCode": 1,
       "file": "HuaweiSignalOverlay.apk",
-      "size": 25905,
-      "sha256": "ace811e06ae895751274cd6098702dbd39e1228f5dea959b109eefde1e2e21b4"
+      "size": 25913,
+      "sha256": "a0f5d52a54dbd61e7e07361cf176bcac9d7893fd89053f44b6348b2f5f147cfb"
     },
     {
       "id": "inside",
@@ -142,8 +142,8 @@
       "package": "com.android.systemui.signalbar_g",
       "versionCode": 1,
       "file": "InsideSignalOverlay.apk",
-      "size": 17713,
-      "sha256": "1c29ccf3cdfce5498dc62a0753d5457d8b47a09f6b5da8065aa741fa18ca6377"
+      "size": 17721,
+      "sha256": "9dbcc9790b85d407c7514b054128dbf3d8f8ab24ed1cb32cebd30ba4c6beb68c"
     },
     {
       "id": "ios",
@@ -151,8 +151,8 @@
       "package": "com.android.systemui.signalbar_ar",
       "versionCode": 1,
       "file": "IosSignalOverlay.apk",
-      "size": 17713,
-      "sha256": "bde677dc7545765cf124fe29e11e22eef17e1e4347e528a7ac3cab345185d5cf"
+      "size": 17721,
+      "sha256": "4dc1bf569c6be8ddcad69445aa35d5374c81462981166f19eeed8c7d72104cf5"
     },
     {
       "id": "mini",
@@ -160,8 +160,8 @@
       "package": "com.android.systemui.signalbar_as",
       "versionCode": 1,
       "file": "MiniSignalOverlay.apk",
-      "size": 17713,
-      "sha256": "63725e0fea3fc72157a268d32dab91f4c0b7e13af937732b6a173ed6978debe1"
+      "size": 17721,
+      "sha256": "313e24ff91dc1d9621d597fd2a5f4ff29ebe4b4e329d5be23f2ecba2c460c861"
     },
     {
       "id": "nothingdot",
@@ -169,8 +169,8 @@
       "package": "com.android.systemui.signalNothingDot",
       "versionCode": 1,
       "file": "NothingDotSignalOverlay.apk",
-      "size": 103810,
-      "sha256": "4ef4cd9a7a54a7a23c76f21bb2e7429a9afce27d618ecb96e10da372edd1e9e4"
+      "size": 103818,
+      "sha256": "60d6f7862ea849f920b4ccbd9fabf123b06dffe3c16648529c92a0ed891f24ea"
     },
     {
       "id": "odin",
@@ -178,8 +178,8 @@
       "package": "com.android.systemui.signalbar_ap",
       "versionCode": 1,
       "file": "OdinSignalOverlay.apk",
-      "size": 17713,
-      "sha256": "44cb0e01d9d841b848bacf55f1ee9f645e2983508b7345e8c630f942fb63dd91"
+      "size": 17721,
+      "sha256": "480f92d6d902af870ac1bd13901e77ed37f081ffe5b173d2a7489dbecbad4689"
     },
     {
       "id": "pills",
@@ -187,8 +187,8 @@
       "package": "com.android.systemui.signalbar_at",
       "versionCode": 1,
       "file": "PillsSignalOverlay.apk",
-      "size": 21809,
-      "sha256": "da5e78d18fe5198ba111d829447bde4c2830d8859e2ee931695fdc26b875e31e"
+      "size": 21817,
+      "sha256": "8208535d12b326c0ca3a8bb9a3242f2fc3aea991302901bb4ba3f0d7b5c3d683"
     },
     {
       "id": "plumpy",
@@ -196,8 +196,8 @@
       "package": "com.custom.overlay.systemui.signalPlumpy",
       "versionCode": 1,
       "file": "PlumpySignalOverlay.apk",
-      "size": 35308,
-      "sha256": "6e05e222d8d39774127b4ead31febd3e968e12521b0566c07d38b20b7e99b44e"
+      "size": 35316,
+      "sha256": "d0fa608a7064dc391f961fa67bade68b7c031be8bfa17da4c84cc5aa8b4d9387"
     },
     {
       "id": "rel",
@@ -205,8 +205,8 @@
       "package": "com.android.systemui.signalbar_ai",
       "versionCode": 1,
       "file": "RelSignalOverlay.apk",
-      "size": 30001,
-      "sha256": "8a2af544ca71f6a6093691a9de50044a4737e4e900edade29e1bb96555c496fa"
+      "size": 30009,
+      "sha256": "b43c2a365ffb803b599e55d748df66a74cca41c80bf5d5eac5f037a7b9b83c6a"
     },
     {
       "id": "roman",
@@ -214,8 +214,8 @@
       "package": "com.android.systemui.signalbar_au",
       "versionCode": 1,
       "file": "RomanSignalOverlay.apk",
-      "size": 17713,
-      "sha256": "c40e85dcd30e0cfa14227d937e3b983b8c8830295e828ba5abe290d693338089"
+      "size": 17721,
+      "sha256": "eb9cb4f89aca6e9f63c4ed4faee9f4e4b2c585455200ae4bb2fb0881303bc53f"
     },
     {
       "id": "round",
@@ -223,8 +223,8 @@
       "package": "com.android.systemui.signalbar_f",
       "versionCode": 1,
       "file": "RoundSignalOverlay.apk",
-      "size": 17713,
-      "sha256": "bc3abe2e9dbd25eb54705911053b13ae8d88c0d734eb279f5ea90aea559fe6fa"
+      "size": 17721,
+      "sha256": "558856742fa24f98ca7389baeffce2b1ae033346d273b9c99eafbf7862fe6850"
     },
     {
       "id": "scroll",
@@ -232,8 +232,8 @@
       "package": "com.android.systemui.signalbar_aj",
       "versionCode": 1,
       "file": "ScrollSignalOverlay.apk",
-      "size": 25905,
-      "sha256": "84022dabecfaac54ebafd7b84c074f24ba6492048d41867bf69c8af546673c8e"
+      "size": 25913,
+      "sha256": "70485a421212228353d14ba24347b21889ea90e3e70684eea7c21d664db07723"
     },
     {
       "id": "sea",
@@ -241,8 +241,8 @@
       "package": "com.android.systemui.signalbar_ak",
       "versionCode": 1,
       "file": "SeaSignalOverlay.apk",
-      "size": 30001,
-      "sha256": "3bff9260f839e12eb9cf893e648f3af3270b0180fa9479d6e5aea91c53afbb52"
+      "size": 30009,
+      "sha256": "b0eb63a40ca1ecb0308031f019876a935c0fe7474b21f1c5942c840b3afb1500"
     },
     {
       "id": "sneaky",
@@ -250,8 +250,8 @@
       "package": "com.android.systemui.signalbar_b",
       "versionCode": 1,
       "file": "SneakySignalOverlay.apk",
-      "size": 21809,
-      "sha256": "b71c0e49ad44b88bf488fcd8e1bdb482cfbe4fd28346b46715fd7b06f48b6ab5"
+      "size": 21817,
+      "sha256": "4867c91bfb8a106c3936d49fe2f75c3d68599539eacd651298c7c96624f424d2"
     },
     {
       "id": "stack",
@@ -259,8 +259,8 @@
       "package": "com.android.systemui.signalbar_al",
       "versionCode": 1,
       "file": "StackSignalOverlay.apk",
-      "size": 50481,
-      "sha256": "00f34e641b99f27802eb1666c7b8b9a3f7cfdc6936b0310fcf13efb66d260864"
+      "size": 50489,
+      "sha256": "99cd276a23a3fa6cb2c096b1c430542c1f97d1898ec7d93793805c74b70e3818"
     },
     {
       "id": "stroke",
@@ -268,8 +268,8 @@
       "package": "com.android.systemui.signalbar_a",
       "versionCode": 1,
       "file": "StrokeSignalOverlay.apk",
-      "size": 17713,
-      "sha256": "a4aad54b3af36a1270737dc77d353c23778d5a80be3ffe8be4cb1bcf87175c3f"
+      "size": 17721,
+      "sha256": "cc07085d1e27b12f211581063a6906e477158e7e064e778f554479d0f0958823"
     },
     {
       "id": "wannui",
@@ -277,8 +277,8 @@
       "package": "com.android.systemui.signalbar_am",
       "versionCode": 1,
       "file": "WannuiSignalOverlay.apk",
-      "size": 25905,
-      "sha256": "de1d3e7234b745df6e02910fffc4320ad8df609dc194596755756db21dba8e7b"
+      "size": 25913,
+      "sha256": "b6379a5a55c4a9cae56a6f34b54785c428e7dcb56f99e4322e13e38768e19065"
     },
     {
       "id": "wavy",
@@ -286,8 +286,8 @@
       "package": "com.crdroid.systemui.signalbar_e",
       "versionCode": 1,
       "file": "WavySignalOverlay.apk",
-      "size": 21809,
-      "sha256": "e88bae4c2f0b4fd1c969b54765d5277914b9f9afe7e90b2423b28163d7cb1122"
+      "size": 21817,
+      "sha256": "0840fe5a491dd16fff1cd0058816340773d921836f24b291108535c1bd98a551"
     },
     {
       "id": "windows",
@@ -295,8 +295,8 @@
       "package": "com.android.systemui.signalbar_an",
       "versionCode": 1,
       "file": "WindowsSignalOverlay.apk",
-      "size": 34097,
-      "sha256": "1d78d95c4fede03933cb93746e76aa35f3e98a70ee2979ed3e843d776443aa19"
+      "size": 34105,
+      "sha256": "e68088796f39da9aa69a8abc8663a26e4bf6ffcb990eeab06434fc49729328d8"
     },
     {
       "id": "wing",
@@ -304,8 +304,8 @@
       "package": "com.android.systemui.signalbar_ao",
       "versionCode": 1,
       "file": "WingSignalOverlay.apk",
-      "size": 144689,
-      "sha256": "e279fc00ab67bda7e1fddbc7c010b44b82bae5bedbcf5ea372cbc30d9ea80488"
+      "size": 144697,
+      "sha256": "aecb049b24a04eaaadc083f5146e74bdb58f4afdaa9b35877ac5d23f5885d22d"
     },
     {
       "id": "xperia",
@@ -313,8 +313,8 @@
       "package": "com.android.systemui.signalbar_c",
       "versionCode": 1,
       "file": "XperiaSignalOverlay.apk",
-      "size": 17713,
-      "sha256": "a60a58fe21f5a7291fca8f4f2c4b0465d907b2b89e3060bb6876937cfe8e612d"
+      "size": 17721,
+      "sha256": "016b7f9f4267763e028f9d66b65043df0b9c3c747322769a2b583aea210b0fe1"
     },
     {
       "id": "zigzag",
@@ -322,8 +322,8 @@
       "package": "com.android.systemui.signalbar_d",
       "versionCode": 1,
       "file": "ZigZagSignalOverlay.apk",
-      "size": 17713,
-      "sha256": "2cc7965fb674233aa1f48f914ce74c0a2c568e26b4e145f10f4401f54ea7760a"
+      "size": 17721,
+      "sha256": "8862beb50c3f433d514e9248887fb4a8be8e8b383b96f42016d7d3f7f4380b9a"
     }
   ]
 }

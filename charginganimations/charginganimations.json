@@ -7,8 +7,8 @@
       "package": "com.android.systemui.charging_animation.ember",
       "versionCode": 4,
       "file": "EmberChargingAnimationOverlay.apk",
-      "size": 8733032,
-      "sha256": "7a08e1681a86bce5c701347da2f2a05a9907463b84c79487e1004cf83b9741b1"
+      "size": 8745519,
+      "sha256": "8355a689aa4291a1a9a06628368105c37602cdee85eb1ab9d3ec12d650885168"
     },
     {
       "id": "moto",
@@ -16,8 +16,8 @@
       "package": "com.android.systemui.charging_animation.moto",
       "versionCode": 36,
       "file": "MotoChargingAnimationOverlay.apk",
-      "size": 3496250,
-      "sha256": "58fc6bcb0e1dc355bf06c292ce08b323ef08563ac1cc26cd62d8fc226798327d"
+      "size": 3496258,
+      "sha256": "b008c79c5f2ea5ba5ab61854bdfdec7fa8af8cd0c992f22ce96f3ddeb1164197"
     },
     {
       "id": "nothing",
@@ -25,8 +25,8 @@
       "package": "com.android.systemui.charging_animation.nothing",
       "versionCode": 36,
       "file": "NothingChargingAnimationOverlay.apk",
-      "size": 954385,
-      "sha256": "de639de543de96af3387eb2370b35ba5defa45b7685093455741ec730e30ec09"
+      "size": 954393,
+      "sha256": "27530992d71c9b8dff80ac5faa9b41921c3fd9de41768a37d73efbe1a14c0a76"
     }
   ]
 }
