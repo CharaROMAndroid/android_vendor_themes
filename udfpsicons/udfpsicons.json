@@ -2,15 +2,6 @@
   "version": 1,
   "udfpsicons": [
     {
-      "id": "anya",
-      "name": "Anya",
-      "package": "android.theme.customization.udfps_icon.anya",
-      "versionCode": 36,
-      "file": "UdfpsIconAnyaOverlay.apk",
-      "size": 29092,
-      "sha256": "92678cf258bf0d88dba13c5f53d629bd710bc7a8da8c90c07326de0406b961aa"
-    },
-    {
       "id": "arcreactor",
       "name": "Arc reactor",
       "package": "android.theme.customization.udfps_icon.arcreactor",
@@ -425,177 +416,6 @@
       "sha256": "5baa4ad27a41d9853d508ecae23ce69642cc30e60458d7b13737d0b72f31a788"
     },
     {
-      "id": "onepiecebrook",
-      "name": "Brook",
-      "package": "android.theme.customization.udfps_icon.onepiecebrook",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceBrookOverlay.apk",
-      "size": 65956,
-      "sha256": "b859af75e1296f99befeb17964f25e42f314f5f8abaccb31aca3d49e16339021"
-    },
-    {
-      "id": "onepiecechopper",
-      "name": "Chopper",
-      "package": "android.theme.customization.udfps_icon.onepiecechopper",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceChopperOverlay.apk",
-      "size": 70052,
-      "sha256": "4960f5ba4adda501190888f79dabd577f2bb2d16be92320c31d0f80dadda2411"
-    },
-    {
-      "id": "onepiecefranky",
-      "name": "Franky",
-      "package": "android.theme.customization.udfps_icon.onepiecefranky",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceFrankyOverlay.apk",
-      "size": 74148,
-      "sha256": "b024e0e81ef02299272c2bfabdb7d12c82ed4431eac787857c7c7d4e87fc94f6"
-    },
-    {
-      "id": "onepiecehancock",
-      "name": "Boa Hancock",
-      "package": "android.theme.customization.udfps_icon.onepiecehancock",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceHancockOverlay.apk",
-      "size": 49572,
-      "sha256": "463b64e2f91f889a6b50ba51745bd8984628df9336592c693e86850d83a933f2"
-    },
-    {
-      "id": "onepiecejinbe",
-      "name": "Jinbe",
-      "package": "android.theme.customization.udfps_icon.onepiecejinbe",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceJinbeOverlay.apk",
-      "size": 57764,
-      "sha256": "8ae1093adf8270a409be96338cd2ed427eeb563bb7a097e3d48e70144f751209"
-    },
-    {
-      "id": "onepieceluffyblue",
-      "name": "Luffy blue",
-      "package": "android.theme.customization.udfps_icon.onepieceluffyblue",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceLuffyBlueOverlay.apk",
-      "size": 53668,
-      "sha256": "65f72b4311be36b09b83c6e69c0f134976df705a01022cf27b27e21e24af19f6"
-    },
-    {
-      "id": "onepieceluffyflame",
-      "name": "Luffy gear 5 flame",
-      "package": "android.theme.customization.udfps_icon.onepieceluffyflame",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceLuffyFlameOverlay.apk",
-      "size": 70052,
-      "sha256": "57d6770a21cb6a37b54ecc1bf714063a3c37e9148bdaaff054a6bd8d136276f6"
-    },
-    {
-      "id": "onepieceluffygear5",
-      "name": "Luffy gear 5",
-      "package": "android.theme.customization.udfps_icon.onepieceluffygear5",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceLuffyGear5Overlay.apk",
-      "size": 70052,
-      "sha256": "3d361cd5975e9c3eb16924f54179ba7ac2e5196db27eec35f8596320758c489a"
-    },
-    {
-      "id": "onepieceluffygrin",
-      "name": "Luffy grin",
-      "package": "android.theme.customization.udfps_icon.onepieceluffygrin",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceLuffyGrinOverlay.apk",
-      "size": 53668,
-      "sha256": "27c9c4411b6219bf7a1baa666024bae0d5592b6abb00a5d66ad20b4c5656960d"
-    },
-    {
-      "id": "onepieceluffy",
-      "name": "Luffy",
-      "package": "android.theme.customization.udfps_icon.onepieceluffy",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceLuffyOverlay.apk",
-      "size": 57764,
-      "sha256": "5c2dcc7468796e745cadbba59692143736b19b0cc96527f6ffd3eeefec21fbe9"
-    },
-    {
-      "id": "onepieceluffysungod",
-      "name": "Luffy sun god",
-      "package": "android.theme.customization.udfps_icon.onepieceluffysungod",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceLuffySunGodOverlay.apk",
-      "size": 74148,
-      "sha256": "7d39871ebe40c48584ed947dd3d170b0f4e2b8a156635890e5537ba9883991a1"
-    },
-    {
-      "id": "onepieceluffywave",
-      "name": "Luffy gear 5 wave",
-      "package": "android.theme.customization.udfps_icon.onepieceluffywave",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceLuffyWaveOverlay.apk",
-      "size": 70052,
-      "sha256": "933c34925a1c34aff8fd1e2fe4ee54ade882ab3a80ece5626ea158836f58d4e0"
-    },
-    {
-      "id": "onepiecenami",
-      "name": "Nami",
-      "package": "android.theme.customization.udfps_icon.onepiecenami",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceNamiOverlay.apk",
-      "size": 65956,
-      "sha256": "907948932a00baac10fc99b97fa2a9a58a059bdf2e14c5de8356ed14f9c61bbb"
-    },
-    {
-      "id": "onepiecenamismile",
-      "name": "Nami smile",
-      "package": "android.theme.customization.udfps_icon.onepiecenamismile",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceNamiSmileOverlay.apk",
-      "size": 78244,
-      "sha256": "fc2f49531a9be1d38536822ccd4e153aa824c441d1674eed67afa221cace10ce"
-    },
-    {
-      "id": "onepiecerobin",
-      "name": "Robin",
-      "package": "android.theme.customization.udfps_icon.onepiecerobin",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceRobinOverlay.apk",
-      "size": 53668,
-      "sha256": "d69d9d541829422d1e412d088861207902bdf9aa7b0dbee404b56711d0274fab"
-    },
-    {
-      "id": "onepiecesanji",
-      "name": "Sanji",
-      "package": "android.theme.customization.udfps_icon.onepiecesanji",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceSanjiOverlay.apk",
-      "size": 61860,
-      "sha256": "d388a1526b00e84830351dbc71f452dfcff6b84c625d5b3580f791614cf61837"
-    },
-    {
-      "id": "onepiecethousandsunny",
-      "name": "Thousand Sunny",
-      "package": "android.theme.customization.udfps_icon.onepiecethousandsunny",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceThousandSunnyOverlay.apk",
-      "size": 65956,
-      "sha256": "869acb74bcc9c018ed4fcbb027390092bc08f2337b09b1262fe6f8603a28c98a"
-    },
-    {
-      "id": "onepieceusopp",
-      "name": "Usopp",
-      "package": "android.theme.customization.udfps_icon.onepieceusopp",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceUsoppOverlay.apk",
-      "size": 65956,
-      "sha256": "887aace71fd738e55b241cba8090dd8c69021f6e7104b044ffcd6a24fa2f84c6"
-    },
-    {
-      "id": "onepiecezoro",
-      "name": "Zoro",
-      "package": "android.theme.customization.udfps_icon.onepiecezoro",
-      "versionCode": 36,
-      "file": "UdfpsIconOnePieceZoroOverlay.apk",
-      "size": 65956,
-      "sha256": "f0c6a192045fef00ca833600edcdba2c2bf27d6e303cc78ebe8aa86bcc83c2ac"
-    },
-    {
       "id": "oneplus2077",
       "name": "OnePlus 2077",
       "package": "android.theme.customization.udfps_icon.oneplus2077",
@@ -785,24 +605,6 @@
       "sha256": "6487ade709635f3b55f6c0bfbaa1f592913d17a3480066ce09dc1e1a41106fa3"
     },
     {
-      "id": "sharinganitachi",
-      "name": "Itachi sharingan",
-      "package": "android.theme.customization.udfps_icon.sharinganitachi",
-      "versionCode": 36,
-      "file": "UdfpsIconSharinganItachiOverlay.apk",
-      "size": 29092,
-      "sha256": "bae6abf63d8a4a96a26839fc277c53876739e9766d878d957ebe3ced1de03fa9"
-    },
-    {
-      "id": "sharingansasuke",
-      "name": "Sasuke sharingan",
-      "package": "android.theme.customization.udfps_icon.sharingansasuke",
-      "versionCode": 36,
-      "file": "UdfpsIconSharinganSasukeOverlay.apk",
-      "size": 65956,
-      "sha256": "469dd276fc1c2fed58c89ca93dc7caef75b73ecc04243c1e45c89bb7a4b8b8ee"
-    },
-    {
       "id": "shooky",
       "name": "Shooky",
       "package": "android.theme.customization.udfps_icon.shooky",
@@ -864,15 +666,6 @@
       "file": "UdfpsIconYieldOverlay.apk",
       "size": 20900,
       "sha256": "869bb47dd20347f00eea9cd9981a94b9099089f99569a210f77decb14c08cded"
-    },
-    {
-      "id": "yor",
-      "name": "Yor",
-      "package": "android.theme.customization.udfps_icon.yor",
-      "versionCode": 36,
-      "file": "UdfpsIconYorOverlay.apk",
-      "size": 29092,
-      "sha256": "f315451dbb732616c49d00e0d5c74beb7fc0db40bf0b4740692d284e07effb73"
     }
   ]
 }
