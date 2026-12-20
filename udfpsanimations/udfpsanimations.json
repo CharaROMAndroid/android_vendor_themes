@@ -1,0 +1,509 @@
+{
+  "version": 1,
+  "udfpsanimations": [
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "package": "android.theme.customization.udfps_animation.aurora",
+      "versionCode": 36,
+      "file": "UdfpsAnimationAuroraOverlay.apk",
+      "size": 2640578,
+      "sha256": "859c469b031f93d58ce13093d11fad8f701b664b15a1823ae18fa10368a1f2c2",
+      "preview": {
+        "file": "UdfpsAnimationAuroraPreview.webp",
+        "size": 26232,
+        "sha256": "d917faaada592eae22aede09967e798b4ebcb0f106197b4620e446e05675cc10"
+      }
+    },
+    {
+      "id": "bloom",
+      "name": "Bloom",
+      "package": "android.theme.customization.udfps_animation.bloom",
+      "versionCode": 36,
+      "file": "UdfpsAnimationBloomOverlay.apk",
+      "size": 3271563,
+      "sha256": "c1c6802ff65b5f415e32b98b6154b1c7923505549178490150cae8dde1f6f1c9",
+      "preview": {
+        "file": "UdfpsAnimationBloomPreview.webp",
+        "size": 45040,
+        "sha256": "dd3df64a1c6ee43ace37a85d1c89e296676656e5edaafd30c64b9abee8329f8c"
+      }
+    },
+    {
+      "id": "cyber",
+      "name": "Cyber",
+      "package": "android.theme.customization.udfps_animation.cyber",
+      "versionCode": 36,
+      "file": "UdfpsAnimationCyberOverlay.apk",
+      "size": 341691,
+      "sha256": "eb04b323fe3cfd464ecf1ca2771930ef786e660e18a6cc2d4a3bb0d190d3e06d",
+      "preview": {
+        "file": "UdfpsAnimationCyberPreview.webp",
+        "size": 20552,
+        "sha256": "f2bd42452f6084a2ece8e0a0201638ac67df01987fc897dc280bb11aede79a02"
+      }
+    },
+    {
+      "id": "electronic",
+      "name": "Electronic",
+      "package": "android.theme.customization.udfps_animation.electronic",
+      "versionCode": 36,
+      "file": "UdfpsAnimationElectronicOverlay.apk",
+      "size": 1550834,
+      "sha256": "bb90d1394958dce3e72161d31921af5c77244fa45c0ba16705c33467eb8c90e9",
+      "preview": {
+        "file": "UdfpsAnimationElectronicPreview.webp",
+        "size": 48078,
+        "sha256": "43568fc3a19c54d2a9afa69b56e4a4dec8e75e373a7af73df4807d47665df905"
+      }
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks",
+      "package": "android.theme.customization.udfps_animation.fireworks",
+      "versionCode": 36,
+      "file": "UdfpsAnimationFireworksOverlay.apk",
+      "size": 3576338,
+      "sha256": "b718640569700e44e4d39255dee27533dad6a7c92a52f39a93effb69c77165ec",
+      "preview": {
+        "file": "UdfpsAnimationFireworksPreview.webp",
+        "size": 59338,
+        "sha256": "7707015dfeb95ab8d4481b580c9a4abeb617121899c71fed8c4c0817464da800"
+      }
+    },
+    {
+      "id": "magic",
+      "name": "Magic",
+      "package": "android.theme.customization.udfps_animation.magic",
+      "versionCode": 36,
+      "file": "UdfpsAnimationMagicOverlay.apk",
+      "size": 2388136,
+      "sha256": "d0e9da1beb89be06b8ec18a7bf4f17be7c4c021d24bf9c9b5882034804009c2d",
+      "preview": {
+        "file": "UdfpsAnimationMagicPreview.webp",
+        "size": 39736,
+        "sha256": "5939a995009f1921a94421fff0f1a30dfad96f4af02247a811db3b55ceb27071"
+      }
+    },
+    {
+      "id": "miuiaod",
+      "name": "MIUI AOD",
+      "package": "android.theme.customization.udfps_animation.miuiaod",
+      "versionCode": 36,
+      "file": "UdfpsAnimationMiuiAodOverlay.apk",
+      "size": 1072139,
+      "sha256": "f39ad87538c3320adb569945d20a43d976680c4739cdf369a7e00dea7ffdb26e",
+      "preview": {
+        "file": "UdfpsAnimationMiuiAodPreview.webp",
+        "size": 34312,
+        "sha256": "b7287900c7c63f695d59ed0eb67cc4a355d1d6fbf5af303d90d99c0fb64c975d"
+      }
+    },
+    {
+      "id": "miuiaurora",
+      "name": "Aurora (K30 Pro)",
+      "package": "android.theme.customization.udfps_animation.miuiaurora",
+      "versionCode": 36,
+      "file": "UdfpsAnimationMiuiAuroraOverlay.apk",
+      "size": 11587798,
+      "sha256": "2c547524709cbfe6942c9511279ef515d837232f37d9c853c73953b5bcd1368b",
+      "preview": {
+        "file": "UdfpsAnimationMiuiAuroraPreview.webp",
+        "size": 48466,
+        "sha256": "20ea3b94ac02bffc6a47a444a258b6678a5508b3def2e3cc25342211d030c48f"
+      }
+    },
+    {
+      "id": "miuiauroraultra",
+      "name": "Aurora (Mi 10 Ultra)",
+      "package": "android.theme.customization.udfps_animation.miuiauroraultra",
+      "versionCode": 36,
+      "file": "UdfpsAnimationMiuiAuroraUltraOverlay.apk",
+      "size": 13709591,
+      "sha256": "5bc28f7a40ad9d1173f00c128081c3acada71e1b169d0398abd9cef9c17af4c9",
+      "preview": {
+        "file": "UdfpsAnimationMiuiAuroraUltraPreview.webp",
+        "size": 48812,
+        "sha256": "a58b679a251702593e1c4d04014676719014fc3deca6e8d1044b6a88506f28c1"
+      }
+    },
+    {
+      "id": "miuidefault",
+      "name": "MIUI default",
+      "package": "android.theme.customization.udfps_animation.miuidefault",
+      "versionCode": 36,
+      "file": "UdfpsAnimationMiuiDefaultOverlay.apk",
+      "size": 1104994,
+      "sha256": "5248e3d371949f7130f9a373bba0dcb02c17a820219858736e61b7a8a945c09f",
+      "preview": {
+        "file": "UdfpsAnimationMiuiDefaultPreview.webp",
+        "size": 30946,
+        "sha256": "641b93ef955db1c152be430862ccb61aaaefaf31ef1a1be64ce38daf94edf55a"
+      }
+    },
+    {
+      "id": "miuilight",
+      "name": "Light",
+      "package": "android.theme.customization.udfps_animation.miuilight",
+      "versionCode": 36,
+      "file": "UdfpsAnimationMiuiLightOverlay.apk",
+      "size": 1088581,
+      "sha256": "02f53a50b924c1f5684f23d6556a98d2b449e5f7601b61212dd422c625d2ac6d",
+      "preview": {
+        "file": "UdfpsAnimationMiuiLightPreview.webp",
+        "size": 30724,
+        "sha256": "9fba98e6ffe4d25f9dfb293fde859478688e7d06a41e9bdc82165bd5b36e10d6"
+      }
+    },
+    {
+      "id": "miuipop",
+      "name": "Pop",
+      "package": "android.theme.customization.udfps_animation.miuipop",
+      "versionCode": 36,
+      "file": "UdfpsAnimationMiuiPopOverlay.apk",
+      "size": 1009319,
+      "sha256": "b28f905f15766266c788e47fab160a794da19ed942faa3ced625065a3f087ff3",
+      "preview": {
+        "file": "UdfpsAnimationMiuiPopPreview.webp",
+        "size": 35290,
+        "sha256": "0ff4d25422434d3eb3f9d23c3859aceb786df4b04da16a25af3131d71fa260ab"
+      }
+    },
+    {
+      "id": "miuipulse",
+      "name": "Pulse",
+      "package": "android.theme.customization.udfps_animation.miuipulse",
+      "versionCode": 36,
+      "file": "UdfpsAnimationMiuiPulseOverlay.apk",
+      "size": 2206413,
+      "sha256": "8969423faec74eb03843d8c5d72c563e30f16c0cd939849193da00709a9a7f28",
+      "preview": {
+        "file": "UdfpsAnimationMiuiPulsePreview.webp",
+        "size": 61488,
+        "sha256": "800f58f5a1c20dd643e6c84e2284b2ca5ae301e6ccc39ec3264c83e31db4486d"
+      }
+    },
+    {
+      "id": "miuipulsewhite",
+      "name": "Pulse (White)",
+      "package": "android.theme.customization.udfps_animation.miuipulsewhite",
+      "versionCode": 36,
+      "file": "UdfpsAnimationMiuiPulseWhiteOverlay.apk",
+      "size": 1194851,
+      "sha256": "e5a2f04b6b3811b1c7e40523c56319e3ba4983846206fa3c9e28430ac9e19a32",
+      "preview": {
+        "file": "UdfpsAnimationMiuiPulseWhitePreview.webp",
+        "size": 31800,
+        "sha256": "d67a146e17de75a140dbdc457a93d6df27f86e3223f42be2280a3e5750c61d46"
+      }
+    },
+    {
+      "id": "miuirhythm",
+      "name": "Rhythm",
+      "package": "android.theme.customization.udfps_animation.miuirhythm",
+      "versionCode": 36,
+      "file": "UdfpsAnimationMiuiRhythmOverlay.apk",
+      "size": 1616329,
+      "sha256": "646b98128e618aef9f2a45b56d4edc9383997953c3c25ec3a762007c478b3a79",
+      "preview": {
+        "file": "UdfpsAnimationMiuiRhythmPreview.webp",
+        "size": 59486,
+        "sha256": "7379ff4b21f49ef65891466239225087c71b658b8eda76e73ff354921d642d08"
+      }
+    },
+    {
+      "id": "miuistarlight",
+      "name": "Starlight",
+      "package": "android.theme.customization.udfps_animation.miuistarlight",
+      "versionCode": 36,
+      "file": "UdfpsAnimationMiuiStarlightOverlay.apk",
+      "size": 15790279,
+      "sha256": "057ca035260239665e24b09008492c018659fa116cf83db4d367cc02933e600a",
+      "preview": {
+        "file": "UdfpsAnimationMiuiStarlightPreview.webp",
+        "size": 55716,
+        "sha256": "a5e75041b0efc80e785c1741315daaeefad13c4fa51e990b435b619563557c5c"
+      }
+    },
+    {
+      "id": "onepluscosmos",
+      "name": "Cosmos",
+      "package": "android.theme.customization.udfps_animation.onepluscosmos",
+      "versionCode": 36,
+      "file": "UdfpsAnimationOnePlusCosmosOverlay.apk",
+      "size": 7098611,
+      "sha256": "780ef98f632cbd987b18203f7ea315c1995fa40cce47535f907a6af744af155b",
+      "preview": {
+        "file": "UdfpsAnimationOnePlusCosmosPreview.webp",
+        "size": 89394,
+        "sha256": "3c090b6e14436062cc611c1e53493bc96330fd4057145019ee176e0f6788e36b"
+      }
+    },
+    {
+      "id": "oneplusenergy",
+      "name": "Energy",
+      "package": "android.theme.customization.udfps_animation.oneplusenergy",
+      "versionCode": 36,
+      "file": "UdfpsAnimationOnePlusEnergyOverlay.apk",
+      "size": 7631178,
+      "sha256": "6536fb33f5da6e6d22d5a14d844914dfbc3fac4b526f6bb57ca28e8c626f3fbe",
+      "preview": {
+        "file": "UdfpsAnimationOnePlusEnergyPreview.webp",
+        "size": 95612,
+        "sha256": "2d53beefa724723f5d408b458e9200f762b032ecfb8b5067592ceaf0c3c1f06a"
+      }
+    },
+    {
+      "id": "oneplusmclaren",
+      "name": "McLaren",
+      "package": "android.theme.customization.udfps_animation.oneplusmclaren",
+      "versionCode": 36,
+      "file": "UdfpsAnimationOnePlusMclarenOverlay.apk",
+      "size": 4679240,
+      "sha256": "c605b23cd8d86e07e2e63c3b570e4a77dd14a6156cb938f4a292b03721ffefcd",
+      "preview": {
+        "file": "UdfpsAnimationOnePlusMclarenPreview.webp",
+        "size": 65046,
+        "sha256": "ba9b2bed0a362f1e3d1cef123c9a886b0be2f43c23f699c5050f288510b2bf93"
+      }
+    },
+    {
+      "id": "oneplusripple",
+      "name": "Ripple",
+      "package": "android.theme.customization.udfps_animation.oneplusripple",
+      "versionCode": 36,
+      "file": "UdfpsAnimationOnePlusRippleOverlay.apk",
+      "size": 2736371,
+      "sha256": "9069177c6c7ab7c15a71db208e9e1eff959ce0f8df69f8a15d00291541951fc6",
+      "preview": {
+        "file": "UdfpsAnimationOnePlusRipplePreview.webp",
+        "size": 34772,
+        "sha256": "b5c1a145b8d474821f4b418a18b5779a110fbb88ceb18f53c7aed966a4d89f56"
+      }
+    },
+    {
+      "id": "oneplusscanning",
+      "name": "Scanning (Cyberpunk 2077)",
+      "package": "android.theme.customization.udfps_animation.oneplusscanning",
+      "versionCode": 36,
+      "file": "UdfpsAnimationOnePlusScanningOverlay.apk",
+      "size": 744381,
+      "sha256": "5f75fbf8f2e782eac39a2718fdc1f33f06497f328c905949353b2165fec7a2da",
+      "preview": {
+        "file": "UdfpsAnimationOnePlusScanningPreview.webp",
+        "size": 22742,
+        "sha256": "a394d17e4b9eb6ad8d4ad620823b59708b9020f9401c0a29f736030475fb3e07"
+      }
+    },
+    {
+      "id": "oneplusstripe",
+      "name": "Stripe",
+      "package": "android.theme.customization.udfps_animation.oneplusstripe",
+      "versionCode": 36,
+      "file": "UdfpsAnimationOnePlusStripeOverlay.apk",
+      "size": 375422,
+      "sha256": "70b21cb5c02300f343a150fc800fb7d5afeecc43ff1e54eb352a6ac75f75a7de",
+      "preview": {
+        "file": "UdfpsAnimationOnePlusStripePreview.webp",
+        "size": 15348,
+        "sha256": "1d895820672b888efc008da1fb669a268873e55ef2c567802109be8969faebb0"
+      }
+    },
+    {
+      "id": "onepluswave",
+      "name": "Wave",
+      "package": "android.theme.customization.udfps_animation.onepluswave",
+      "versionCode": 36,
+      "file": "UdfpsAnimationOnePlusWaveOverlay.apk",
+      "size": 970310,
+      "sha256": "c9f7b25663790d471a870786019cee5fe64dfcf55807ad44d49815361c345292",
+      "preview": {
+        "file": "UdfpsAnimationOnePlusWavePreview.webp",
+        "size": 26246,
+        "sha256": "34794a154b8b78f130ee1ec6daf1fe4dae482743d8ff4fcc5c28bf527990e2df"
+      }
+    },
+    {
+      "id": "pacman",
+      "name": "Pacman",
+      "package": "android.theme.customization.udfps_animation.pacman",
+      "versionCode": 36,
+      "file": "UdfpsAnimationPacmanOverlay.apk",
+      "size": 208646,
+      "sha256": "018058a12344d24aeaba52add33870d1344995a62231cb6bb431ac92cf084c8b",
+      "preview": {
+        "file": "UdfpsAnimationPacmanPreview.webp",
+        "size": 5672,
+        "sha256": "5cd82038dbb6d15945bc2f7b09d310990d4b935f92f9ddb3e5fd31e3615c24c0"
+      }
+    },
+    {
+      "id": "pureviewdna",
+      "name": "DNA",
+      "package": "android.theme.customization.udfps_animation.pureviewdna",
+      "versionCode": 36,
+      "file": "UdfpsAnimationPureviewDnaOverlay.apk",
+      "size": 4525828,
+      "sha256": "a01bfd1c05b9bece9f579368714af46ef2528c73edfe9b076f91e7e6874047cf",
+      "preview": {
+        "file": "UdfpsAnimationPureviewDnaPreview.webp",
+        "size": 60504,
+        "sha256": "ad9dd305d8e9888de76422866ad5f225b8b9284f72a092fb3521bf3f79a3aa1b"
+      }
+    },
+    {
+      "id": "pureviewfuture",
+      "name": "Future",
+      "package": "android.theme.customization.udfps_animation.pureviewfuture",
+      "versionCode": 36,
+      "file": "UdfpsAnimationPureviewFutureOverlay.apk",
+      "size": 11080286,
+      "sha256": "e6b0536d3e9ab5f730abe33a168c095df6a49b452937a9e36a2d91f7d3a5956c",
+      "preview": {
+        "file": "UdfpsAnimationPureviewFuturePreview.webp",
+        "size": 58350,
+        "sha256": "93830387b053c30a4e6350d46679c410238679624f6180b42acb836fe6f3677c"
+      }
+    },
+    {
+      "id": "pureviewhaloring",
+      "name": "Halo ring",
+      "package": "android.theme.customization.udfps_animation.pureviewhaloring",
+      "versionCode": 36,
+      "file": "UdfpsAnimationPureviewHaloRingOverlay.apk",
+      "size": 1827560,
+      "sha256": "f3e20b094dd7fecf94b527078335238d316c891e5126d1e4941d1f8a3098636b",
+      "preview": {
+        "file": "UdfpsAnimationPureviewHaloRingPreview.webp",
+        "size": 16414,
+        "sha256": "ba2c5d4ca3efa8853a024942f556b20dc05c8aba85aeeae30546017008e93d9a"
+      }
+    },
+    {
+      "id": "pureviewmolecular",
+      "name": "Molecular",
+      "package": "android.theme.customization.udfps_animation.pureviewmolecular",
+      "versionCode": 36,
+      "file": "UdfpsAnimationPureviewMolecularOverlay.apk",
+      "size": 9916392,
+      "sha256": "a7911f15d93945dc2c9570391eb8440a80b2b33460a9a74e5103e195edead1f9",
+      "preview": {
+        "file": "UdfpsAnimationPureviewMolecularPreview.webp",
+        "size": 61308,
+        "sha256": "9e27505640d084daacbfdd94c323c9abb435f0a96b66ca12279417ff445dd897"
+      }
+    },
+    {
+      "id": "rogfusion",
+      "name": "Fusion",
+      "package": "android.theme.customization.udfps_animation.rogfusion",
+      "versionCode": 36,
+      "file": "UdfpsAnimationRogFusionOverlay.apk",
+      "size": 673512,
+      "sha256": "792cd600dbf96c4870e36b59f2c5c75e55d38c34d26e35ee77a80c307724bea8",
+      "preview": {
+        "file": "UdfpsAnimationRogFusionPreview.webp",
+        "size": 21434,
+        "sha256": "b42a8e6950b260334ed95689c8f846fa407868dc53f42bd5d59ba674d983a91b"
+      }
+    },
+    {
+      "id": "rogpulsar",
+      "name": "Pulsar",
+      "package": "android.theme.customization.udfps_animation.rogpulsar",
+      "versionCode": 36,
+      "file": "UdfpsAnimationRogPulsarOverlay.apk",
+      "size": 1728704,
+      "sha256": "2fbdfecaeaa86f82e546070a6aaf254cbc1abd4863eb0fb5b20ca49a9d8f1190",
+      "preview": {
+        "file": "UdfpsAnimationRogPulsarPreview.webp",
+        "size": 23296,
+        "sha256": "9e6922c9632c8b2038f9649410bd6795a5ef05a1a2bc496347ef582b538f6a84"
+      }
+    },
+    {
+      "id": "rogsupernova",
+      "name": "Supernova",
+      "package": "android.theme.customization.udfps_animation.rogsupernova",
+      "versionCode": 36,
+      "file": "UdfpsAnimationRogSupernovaOverlay.apk",
+      "size": 4177104,
+      "sha256": "b6dee8f823d276b525461b54f7c7d7ff0263fb785702aead95f83494db843d7e",
+      "preview": {
+        "file": "UdfpsAnimationRogSupernovaPreview.webp",
+        "size": 50210,
+        "sha256": "0b65378dc8e10dbc7a7f19ccddb32455ea17669531b2ca2666f077646534511f"
+      }
+    },
+    {
+      "id": "scan",
+      "name": "Scan",
+      "package": "android.theme.customization.udfps_animation.scan",
+      "versionCode": 36,
+      "file": "UdfpsAnimationScanOverlay.apk",
+      "size": 1312578,
+      "sha256": "cd6bca93f62f306f4486bf9a5f2c47a08927826d71b0221d53a90b8413f20c1d",
+      "preview": {
+        "file": "UdfpsAnimationScanPreview.webp",
+        "size": 53644,
+        "sha256": "0f27136a95afa139e796e7df002e1264e8afe415646fa13b6b008212272346db"
+      }
+    },
+    {
+      "id": "simple",
+      "name": "Simple",
+      "package": "android.theme.customization.udfps_animation.simple",
+      "versionCode": 36,
+      "file": "UdfpsAnimationSimpleOverlay.apk",
+      "size": 608182,
+      "sha256": "0e07523f546666756e8bb03b7c47fb3ea1113d9f92be831b55db8794f83bbd14",
+      "preview": {
+        "file": "UdfpsAnimationSimplePreview.webp",
+        "size": 30836,
+        "sha256": "c03fd3c5afe111143fb07b6222f82bbfb88289ed25e7814de7268db1281edeab"
+      }
+    },
+    {
+      "id": "smoke",
+      "name": "Smoke",
+      "package": "android.theme.customization.udfps_animation.smoke",
+      "versionCode": 36,
+      "file": "UdfpsAnimationSmokeOverlay.apk",
+      "size": 874248,
+      "sha256": "d1230423f7ee7b05634cd62848aee9ab7d243cdd6ad7f0a4dc8620757cfd6d64",
+      "preview": {
+        "file": "UdfpsAnimationSmokePreview.webp",
+        "size": 18674,
+        "sha256": "1bacfc30a9867455d36b1da5f06e3e67b0d6183101f49900275215cab942dc77"
+      }
+    },
+    {
+      "id": "warp",
+      "name": "Warp",
+      "package": "android.theme.customization.udfps_animation.warp",
+      "versionCode": 36,
+      "file": "UdfpsAnimationWarpOverlay.apk",
+      "size": 3028878,
+      "sha256": "412fd2e2f6f5c4e5ccca4ca85669e9c842921600bbc8f25632f0a6c45f057b99",
+      "preview": {
+        "file": "UdfpsAnimationWarpPreview.webp",
+        "size": 57684,
+        "sha256": "84ab77494cbc3f5408c1a589508ca203499faafad4dd5e4012101869f21fb274"
+      }
+    },
+    {
+      "id": "wormhole",
+      "name": "Worm hole",
+      "package": "android.theme.customization.udfps_animation.wormhole",
+      "versionCode": 36,
+      "file": "UdfpsAnimationWormHoleOverlay.apk",
+      "size": 2391946,
+      "sha256": "1a0d9f475396a437049cfb4d0584d48a5aee1c98d56290ab6126c74ced50d37a",
+      "preview": {
+        "file": "UdfpsAnimationWormHolePreview.webp",
+        "size": 53198,
+        "sha256": "1795d81dd214d528370f504c77e969d66273fd0c2e29173b6c9d960a203a0fa9"
+      }
+    }
+  ]
+}
