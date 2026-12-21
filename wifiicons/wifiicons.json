@@ -2,13 +2,40 @@
   "version": 1,
   "wifiicons": [
     {
+      "id": "acherusg",
+      "name": "Acherus G",
+      "package": "com.android.systemui.AcherusSubsWifiG",
+      "versionCode": 1,
+      "file": "AcherusGWiFiOverlay.apk",
+      "size": 13138,
+      "sha256": "fbf4e8d07ba5da7108e12255c8102fce6ec8937b2e1a6cfa0ed007fc741a5635"
+    },
+    {
+      "id": "acherust",
+      "name": "Acherus T",
+      "package": "com.android.systemui.AcherusSubsWifiT",
+      "versionCode": 1,
+      "file": "AcherusTWiFiOverlay.apk",
+      "size": 17234,
+      "sha256": "f92d81521f00d5b0e0982d21a1bf6c74e1c8c144335a958caa212c5823b90d02"
+    },
+    {
+      "id": "acherus",
+      "name": "Acherus",
+      "package": "com.android.systemui.wifibar_l",
+      "versionCode": 1,
+      "file": "AcherusWiFiOverlay.apk",
+      "size": 13041,
+      "sha256": "026509e29edbc8908e42871ab23df4452b13eb88f44e8a5125875f74d77f9e92"
+    },
+    {
       "id": "aurora",
       "name": "Aurora",
-      "package": "com.custom.overlay.systemui.wifiAurora",
+      "package": "com.android.systemui.wifiAurora",
       "versionCode": 1,
       "file": "AuroraWiFiOverlay.apk",
-      "size": 13041,
-      "sha256": "a35f35f4cf816645c612e1e84c355e2d78379439f24043ef357510e07db8a54e"
+      "size": 13029,
+      "sha256": "0b3625e9d9ce974bca8ece45713d7d39b445b37436c5e73047ff730c6f83574d"
     },
     {
       "id": "bars",
@@ -31,20 +58,20 @@
     {
       "id": "faintui",
       "name": "FaintUI",
-      "package": "com.custom.overlay.systemui.wifiFaintUI",
+      "package": "com.android.systemui.wifiFaintUI",
       "versionCode": 1,
       "file": "FaintUIWiFiOverlay.apk",
-      "size": 17340,
-      "sha256": "911d11baeca8bdbff6463cbececbed2feda07c0bf086aaa7958a3d3a198586cc"
+      "size": 17328,
+      "sha256": "96e29adbae85e18956bb929c83a87ad5d70d51450c2b27cc52a45dcfa9b9ae75"
     },
     {
       "id": "forlorn",
       "name": "Forlorn",
-      "package": "com.custom.overlay.systemui.wifiForlorn",
+      "package": "com.android.systemui.wifiForlorn",
       "versionCode": 1,
       "file": "ForlornWiFiOverlay.apk",
-      "size": 17340,
-      "sha256": "3070e143dd0490a070ca822983cfcce400861a5a4c8f2f4e21e1f6d54004442e"
+      "size": 13232,
+      "sha256": "4b83bf869c4f3baae903d5adac996ba8d9c1fa1a7af8f641f8a645cf4b45623d"
     },
     {
       "id": "gradicon",
@@ -56,6 +83,15 @@
       "sha256": "445cc547b715ba99c3237aef97eeac042f2e0206ced611be7b7db40615eede0b"
     },
     {
+      "id": "hollow",
+      "name": "Hollow",
+      "package": "com.android.systemui.wifiHollow",
+      "versionCode": 1,
+      "file": "HollowWiFiOverlay.apk",
+      "size": 17328,
+      "sha256": "6d129a930ff6ef9e1fd3c07e59f107d21b510d0a7e1fbdab4c1b0a07021df93c"
+    },
+    {
       "id": "inside",
       "name": "Inside",
       "package": "com.android.systemui.wifibar_g",
@@ -63,6 +99,15 @@
       "file": "InsideWiFiOverlay.apk",
       "size": 13041,
       "sha256": "a8f920d40ea27a5cdf0ddc09ea40056585fe1987df66887632e8034f11686ca5"
+    },
+    {
+      "id": "liv",
+      "name": "Liv",
+      "package": "com.android.systemui.LivWifi",
+      "versionCode": 1,
+      "file": "LivWiFiOverlay.apk",
+      "size": 13138,
+      "sha256": "6407f4a755c2d748ac29bb3a854433f251f1f6118ced55ede1fa0d157b0861e1"
     },
     {
       "id": "nothingdot",
@@ -74,13 +119,22 @@
       "sha256": "cc4d1fd23feb3a2ae949bbc981f71225671a567101240c4c6f7e2ca3db5be002"
     },
     {
+      "id": "pavlova",
+      "name": "Pavlova UI",
+      "package": "com.android.systemui.wifibar_m",
+      "versionCode": 1,
+      "file": "PavlovaWiFiOverlay.apk",
+      "size": 13041,
+      "sha256": "56dbd147a3d6039c3ce68eb2c32368f1a58a663a04a9c55cac5b2644367cc002"
+    },
+    {
       "id": "plumpy",
       "name": "Plumpy",
-      "package": "com.custom.overlay.systemui.wifiPlumpy",
+      "package": "com.android.systemui.wifiPlumpy",
       "versionCode": 1,
       "file": "PlumpyWiFiOverlay.apk",
-      "size": 17340,
-      "sha256": "e5ec9ffce6c5c87b6f50fac7c8a4d9ab4e7d58ced7f27e0503a12f64c6faab5c"
+      "size": 17328,
+      "sha256": "57f2025f06069405c9f19fc3512c698c376474e31c608babad439050f3fd71f0"
     },
     {
       "id": "round",

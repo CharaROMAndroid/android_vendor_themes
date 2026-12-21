@@ -2,6 +2,33 @@
   "version": 1,
   "signalicons": [
     {
+      "id": "acherusg",
+      "name": "Acherus G",
+      "package": "com.android.systemui.AcherusSubsSignalG",
+      "versionCode": 1,
+      "file": "AcherusGSignalOverlay.apk",
+      "size": 17721,
+      "sha256": "8b01a23fde3820909606561681926838d079f8363dd16b3d27bcb86d2a6b999d"
+    },
+    {
+      "id": "acherus",
+      "name": "Acherus",
+      "package": "com.android.systemui.signalbar_l",
+      "versionCode": 1,
+      "file": "AcherusSignalOverlay.apk",
+      "size": 17721,
+      "sha256": "c3fa07d62fb277bb4e653cd5449b772807bfadeb861088160b97c6d804de7d61"
+    },
+    {
+      "id": "acherust",
+      "name": "Acherus T",
+      "package": "com.android.systemui.AcherusSubsSignalT",
+      "versionCode": 1,
+      "file": "AcherusTSignalOverlay.apk",
+      "size": 17721,
+      "sha256": "07b5e8d482e816dcaadb0f8b660bd2dabfd0904b746d33dd70e62c69b94936e1"
+    },
+    {
       "id": "aquarium",
       "name": "Aquarium",
       "package": "com.android.systemui.signalbar_aa",
@@ -13,11 +40,11 @@
     {
       "id": "aurora",
       "name": "Aurora",
-      "package": "com.custom.overlay.systemui.signalAurora",
+      "package": "com.android.systemui.signalAurora",
       "versionCode": 1,
       "file": "AuroraSignalOverlay.apk",
-      "size": 35316,
-      "sha256": "ae7a00adcbbb841e3956ea49d5b0fe8b4203162e41448a0814977d62c9aa6039"
+      "size": 35304,
+      "sha256": "a37c3316f16357c6313e0f3eb8480b9757d04f5e90bb723eb2c69c8f31ed7780"
     },
     {
       "id": "bars",
@@ -94,11 +121,11 @@
     {
       "id": "faintui",
       "name": "FaintUI",
-      "package": "com.custom.overlay.systemui.signalFaintUI",
+      "package": "com.android.systemui.signalFaintUI",
       "versionCode": 1,
       "file": "FaintUISignalOverlay.apk",
-      "size": 39412,
-      "sha256": "453c957c7006818dcee25e9c33dad0d162479f451a329160b79773b898cb64dc"
+      "size": 39400,
+      "sha256": "5f1cfc85d38eb9ebb9bb01015ed2705e03064c42b6d4890c39fa26a28e3d7e23"
     },
     {
       "id": "fan",
@@ -112,11 +139,11 @@
     {
       "id": "forlorn",
       "name": "Forlorn",
-      "package": "com.custom.overlay.systemui.signalForlorn",
+      "package": "com.android.systemui.signalForlorn",
       "versionCode": 1,
       "file": "ForlornSignalOverlay.apk",
-      "size": 31220,
-      "sha256": "45f3432478d8ce0bbfbf1ecc7fc82a8b32846fe8d997b75623091388c00c5aaf"
+      "size": 31208,
+      "sha256": "c1ba1bcb37d401bc865c380b7cf794821f9d87c6e28a1750b3bcbfc60ed65b01"
     },
     {
       "id": "gradicon",
@@ -126,6 +153,15 @@
       "file": "GradiconSignalOverlay.apk",
       "size": 115674,
       "sha256": "b0da2f6927b1822c8d0a28b5e2ae09deb09702c99fe203882ec118beab4e8765"
+    },
+    {
+      "id": "hollow",
+      "name": "Hollow",
+      "package": "com.android.systemui.signalHollow",
+      "versionCode": 1,
+      "file": "HollowSignalOverlay.apk",
+      "size": 17709,
+      "sha256": "79993b070bc4ce6c46a72d7f32e755ff623e63e15a20778ac50e04013d8be6f2"
     },
     {
       "id": "huawei",
@@ -155,6 +191,15 @@
       "sha256": "4dc1bf569c6be8ddcad69445aa35d5374c81462981166f19eeed8c7d72104cf5"
     },
     {
+      "id": "liv",
+      "name": "Liv",
+      "package": "com.android.systemui.LivSignal",
+      "versionCode": 1,
+      "file": "LivSignalOverlay.apk",
+      "size": 21817,
+      "sha256": "a6ef6aa0a210f177a0834e3587e03b3e87f112db7a63752e54b3612e3cc0f85a"
+    },
+    {
       "id": "mini",
       "name": "Mini",
       "package": "com.android.systemui.signalbar_as",
@@ -182,6 +227,15 @@
       "sha256": "480f92d6d902af870ac1bd13901e77ed37f081ffe5b173d2a7489dbecbad4689"
     },
     {
+      "id": "pavlova",
+      "name": "Pavlova UI",
+      "package": "com.android.systemui.signalbar_m",
+      "versionCode": 1,
+      "file": "PavlovaSignalOverlay.apk",
+      "size": 17721,
+      "sha256": "ad3f352e9fc983db86655e677cd5fef19b0886babf67d801fffd600d9b970e8d"
+    },
+    {
       "id": "pills",
       "name": "Pills",
       "package": "com.android.systemui.signalbar_at",
@@ -193,11 +247,11 @@
     {
       "id": "plumpy",
       "name": "Plumpy",
-      "package": "com.custom.overlay.systemui.signalPlumpy",
+      "package": "com.android.systemui.signalPlumpy",
       "versionCode": 1,
       "file": "PlumpySignalOverlay.apk",
-      "size": 35316,
-      "sha256": "d0fa608a7064dc391f961fa67bade68b7c031be8bfa17da4c84cc5aa8b4d9387"
+      "size": 35304,
+      "sha256": "65745f7aeee99ff43ef83dc5c4f6f5221102a503adc94cda679ee5b73be99ae5"
     },
     {
       "id": "rel",
